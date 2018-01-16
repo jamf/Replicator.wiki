@@ -52,3 +52,6 @@ If you're interested in learning about working with the Jamf Pro API I encourage
 ### **<p align="center">Things to work on<p>**
 **Patch**<br>
 **UAPI Integration**
+**UAPI Integration**<br>
+**Customizable application preferences**<br>
+**Keychain Integration (saving account credentials)**<br>
