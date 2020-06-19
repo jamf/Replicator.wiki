@@ -2,7 +2,7 @@
 
 Whether you want to move objects from a Dev/QA environment to a Production server or want a clean start on a new server, Jamf Migrator allows you to selectively copy objects.
 
-The application utilizes the Jamf Pro API (https://your.jamf.server:port/api) to copy/update objects between servers.  The source server requires an account with read only permissions on all objects you intend to migrate. The destination server requires an account with create/read/update/delete on all objects that may be migrated.  No permissions are needed for objects that won't/can't be migrated, these may include the following:
+The application utilizes the Jamf Pro API (https://your.jamf.server:port/api) to copy/update objects between servers.  The building endpoint is used on both source and destination server to test authentication.  The source server requires an account with read only permissions on all objects you intend to migrate. The destination server requires an account with create/read/update/delete on all objects that may be migrated.  No permissions are needed for objects that won't/can't be migrated, these may include the following:
 * Advanced Volume Purchasing Content Searches
 * AirPlay Permissions
 * Allowed File Extensions
